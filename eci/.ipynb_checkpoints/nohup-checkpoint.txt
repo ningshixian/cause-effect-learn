@@ -1,0 +1,12 @@
+nohup: ignoring input
+Loading data
+Data loaded
+batch_size:16
+num_epoch: 10
+initial_lr: 5e-06
+seed: 2022
+mlp_size: 2
+Start training ...
+====================
+Epoch: 0
+Train 0:   0%|                                    | 0/2631 [00:00<?, ?it/s]Train 0:   0%|                            | 2/2631 [00:00<17:18,  2.53it/s]Train 0:   0%|                            | 3/2631 [00:00<12:38,  3.47it/s]Train 0:   0%|                            | 4/2631 [00:01<10:15,  4.26it/s]Train 0:   0%|                            | 5/2631 [00:01<08:47,  4.98it/s]

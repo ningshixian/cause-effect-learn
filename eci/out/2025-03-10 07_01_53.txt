@@ -1,0 +1,815 @@
+Loading data
+batch_size:16
+num_epoch: 10
+initial_lr: 5e-06
+seed: 2022
+mlp_size: 2
+
+
+Start training ...
+Epoch: 0
+loss=0.3427, acc=0.8837
+loss=0.2632, acc=0.8973
+loss=0.2276, acc=0.9080
+loss=0.2332, acc=0.8950
+loss=0.2057, acc=0.9083
+loss=0.1972, acc=0.9150
+loss=0.1856, acc=0.9150
+loss=0.1790, acc=0.9223
+loss=0.1836, acc=0.9167
+loss=0.1985, acc=0.9023
+loss=0.1830, acc=0.9157
+loss=0.1861, acc=0.9187
+loss=0.1877, acc=0.9180
+====================
+Label-0:
+	INTRA-SENTENCE:
+		TP: 565, TP+FP: 661, TP+FN: 636
+		precision score: 0.8548
+		recall score: 0.8884
+		f1 score: 0.8712
+	CROSS-SENTENCE:
+		TP: 4636, TP+FP: 4871, TP+FN: 4936
+		precision score: 0.9517552863886364
+		recall score: 0.9392220421391938
+		f1 score: 0.9454471291011343
+	INTRA + CROSS:
+		TP: 5201, TP+FP: 5532, TP+FN: 5572
+		precision score: 0.9401663051337672
+		recall score: 0.9334170854271356
+		f1 score: 0.9367795389048992
+Label-1:
+	INTRA-SENTENCE:
+		TP: 78, TP+FP: 149, TP+FN: 174
+		precision score: 0.5235
+		recall score: 0.4483
+		f1 score: 0.483
+	CROSS-SENTENCE:
+		TP: 140, TP+FP: 440, TP+FN: 375
+		precision score: 0.31818181818109503
+		recall score: 0.3733333333323378
+		f1 score: 0.3435582817109263
+	INTRA + CROSS:
+		TP: 218, TP+FP: 589, TP+FN: 549
+		precision score: 0.3701188455008489
+		recall score: 0.3970856102003643
+		f1 score: 0.38312829525483305
+分类报告：
+              precision    recall  f1-score   support
+
+           0       0.94      0.93      0.94      5572
+           1       0.37      0.40      0.38       549
+
+    accuracy                           0.89      6121
+   macro avg       0.66      0.67      0.66      6121
+weighted avg       0.89      0.89      0.89      6121
+
+New best epoch...
+====================
+Label-0:
+	INTRA-SENTENCE:
+		TP: 961, TP+FP: 1125, TP+FN: 1039
+		precision score: 0.8542
+		recall score: 0.9249
+		f1 score: 0.8882
+	CROSS-SENTENCE:
+		TP: 6295, TP+FP: 6673, TP+FN: 6452
+		precision score: 0.9433538138766756
+		recall score: 0.975666460012248
+		f1 score: 0.9592380947380907
+	INTRA + CROSS:
+		TP: 7256, TP+FP: 7798, TP+FN: 7491
+		precision score: 0.9304949987176199
+		recall score: 0.9686290214924577
+		f1 score: 0.9491791484073517
+Label-1:
+	INTRA-SENTENCE:
+		TP: 144, TP+FP: 222, TP+FN: 308
+		precision score: 0.6486
+		recall score: 0.4675
+		f1 score: 0.5434
+	CROSS-SENTENCE:
+		TP: 239, TP+FP: 396, TP+FN: 617
+		precision score: 0.6035353535338295
+		recall score: 0.38735818476436407
+		f1 score: 0.47186574483382365
+	INTRA + CROSS:
+		TP: 383, TP+FP: 618, TP+FN: 925
+		precision score: 0.6197411003236246
+		recall score: 0.41405405405405404
+		f1 score: 0.4964355152300713
+分类报告：
+              precision    recall  f1-score   support
+
+           0       0.93      0.97      0.95      7491
+           1       0.62      0.41      0.50       925
+
+    accuracy                           0.91      8416
+   macro avg       0.78      0.69      0.72      8416
+weighted avg       0.90      0.91      0.90      8416
+
+====================
+Best result at epoch: 0
+Eval intra: {'epoch': 0, 'p': 0.5235, 'r': 0.4483, 'f1': 0.483}
+Eval cross: {'epoch': 0, 'p': 0.31818181818109503, 'r': 0.3733333333323378, 'f1': 0.3435582817109263}
+Eval intra cross: {'epoch': 0, 'p': np.float64(0.3701188455008489), 'r': np.float64(0.3970856102003643), 'f1': np.float64(0.38312829525483305)}
+Breakout: 0
+Epoch: 1
+loss=0.1609, acc=0.9283
+loss=0.1551, acc=0.9310
+loss=0.1712, acc=0.9170
+loss=0.1512, acc=0.9347
+loss=0.1524, acc=0.9363
+loss=0.1422, acc=0.9333
+loss=0.1516, acc=0.9307
+loss=0.1580, acc=0.9297
+loss=0.1524, acc=0.9320
+loss=0.1515, acc=0.9320
+loss=0.1544, acc=0.9320
+loss=0.1495, acc=0.9300
+loss=0.1502, acc=0.9320
+====================
+Label-0:
+	INTRA-SENTENCE:
+		TP: 577, TP+FP: 669, TP+FN: 636
+		precision score: 0.8625
+		recall score: 0.9072
+		f1 score: 0.8843
+	CROSS-SENTENCE:
+		TP: 4722, TP+FP: 4965, TP+FN: 4936
+		precision score: 0.9510574018124972
+		recall score: 0.9566450567259001
+		f1 score: 0.9538430456567654
+	INTRA + CROSS:
+		TP: 5299, TP+FP: 5634, TP+FN: 5572
+		precision score: 0.940539581114661
+		recall score: 0.9510050251256281
+		f1 score: 0.9457433517758344
+Label-1:
+	INTRA-SENTENCE:
+		TP: 82, TP+FP: 141, TP+FN: 174
+		precision score: 0.5816
+		recall score: 0.4713
+		f1 score: 0.5206
+	CROSS-SENTENCE:
+		TP: 132, TP+FP: 346, TP+FN: 375
+		precision score: 0.3815028901723078
+		recall score: 0.35199999999906134
+		f1 score: 0.3661581132307225
+	INTRA + CROSS:
+		TP: 214, TP+FP: 487, TP+FN: 549
+		precision score: 0.4394250513347023
+		recall score: 0.38979963570127507
+		f1 score: 0.41312741312741313
+分类报告：
+              precision    recall  f1-score   support
+
+           0       0.94      0.95      0.95      5572
+           1       0.44      0.39      0.41       549
+
+    accuracy                           0.90      6121
+   macro avg       0.69      0.67      0.68      6121
+weighted avg       0.90      0.90      0.90      6121
+
+New best epoch...
+====================
+Label-0:
+	INTRA-SENTENCE:
+		TP: 959, TP+FP: 1090, TP+FN: 1039
+		precision score: 0.8798
+		recall score: 0.923
+		f1 score: 0.9009
+	CROSS-SENTENCE:
+		TP: 6350, TP+FP: 6777, TP+FN: 6452
+		precision score: 0.936992769661954
+		recall score: 0.9841909485429348
+		f1 score: 0.9600120941407189
+	INTRA + CROSS:
+		TP: 7309, TP+FP: 7867, TP+FN: 7491
+		precision score: 0.9290708020846574
+		recall score: 0.9757041783473501
+		f1 score: 0.9518166427920303
+Label-1:
+	INTRA-SENTENCE:
+		TP: 177, TP+FP: 257, TP+FN: 308
+		precision score: 0.6887
+		recall score: 0.5747
+		f1 score: 0.6265
+	CROSS-SENTENCE:
+		TP: 190, TP+FP: 292, TP+FN: 617
+		precision score: 0.6506849315046209
+		recall score: 0.3079416531599547
+		f1 score: 0.41804180374341415
+	INTRA + CROSS:
+		TP: 367, TP+FP: 549, TP+FN: 925
+		precision score: 0.668488160291439
+		recall score: 0.39675675675675676
+		f1 score: 0.49796472184531887
+分类报告：
+              precision    recall  f1-score   support
+
+           0       0.93      0.98      0.95      7491
+           1       0.67      0.40      0.50       925
+
+    accuracy                           0.91      8416
+   macro avg       0.80      0.69      0.72      8416
+weighted avg       0.90      0.91      0.90      8416
+
+====================
+Best result at epoch: 1
+Eval intra: {'epoch': 1, 'p': 0.5816, 'r': 0.4713, 'f1': 0.5206}
+Eval cross: {'epoch': 1, 'p': 0.3815028901723078, 'r': 0.35199999999906134, 'f1': 0.3661581132307225}
+Eval intra cross: {'epoch': 1, 'p': np.float64(0.4394250513347023), 'r': np.float64(0.38979963570127507), 'f1': np.float64(0.41312741312741313)}
+Breakout: 0
+Epoch: 2
+loss=0.1227, acc=0.9460
+loss=0.1382, acc=0.9383
+loss=0.1404, acc=0.9340
+loss=0.1212, acc=0.9430
+loss=0.1230, acc=0.9450
+loss=0.1271, acc=0.9420
+loss=0.1287, acc=0.9387
+loss=0.1299, acc=0.9440
+loss=0.1461, acc=0.9330
+loss=0.1345, acc=0.9387
+loss=0.1238, acc=0.9473
+loss=0.1341, acc=0.9397
+loss=0.1417, acc=0.9407
+====================
+Label-0:
+	INTRA-SENTENCE:
+		TP: 566, TP+FP: 662, TP+FN: 636
+		precision score: 0.855
+		recall score: 0.8899
+		f1 score: 0.8721
+	CROSS-SENTENCE:
+		TP: 4610, TP+FP: 4840, TP+FN: 4936
+		precision score: 0.9524793388427784
+		recall score: 0.9339546191246081
+		f1 score: 0.943126022413112
+	INTRA + CROSS:
+		TP: 5176, TP+FP: 5502, TP+FN: 5572
+		precision score: 0.940748818611414
+		recall score: 0.9289303661162958
+		f1 score: 0.9348022394798627
+Label-1:
+	INTRA-SENTENCE:
+		TP: 78, TP+FP: 148, TP+FN: 174
+		precision score: 0.527
+		recall score: 0.4483
+		f1 score: 0.4845
+	CROSS-SENTENCE:
+		TP: 145, TP+FP: 471, TP+FN: 375
+		precision score: 0.3078556263263103
+		recall score: 0.38666666666563554
+		f1 score: 0.342789597614375
+	INTRA + CROSS:
+		TP: 223, TP+FP: 619, TP+FN: 549
+		precision score: 0.3602584814216478
+		recall score: 0.40619307832422585
+		f1 score: 0.3818493150684932
+分类报告：
+              precision    recall  f1-score   support
+
+           0       0.94      0.93      0.93      5572
+           1       0.36      0.41      0.38       549
+
+    accuracy                           0.88      6121
+   macro avg       0.65      0.67      0.66      6121
+weighted avg       0.89      0.88      0.89      6121
+
+====================
+Best result at epoch: 1
+Eval intra: {'epoch': 1, 'p': 0.5816, 'r': 0.4713, 'f1': 0.5206}
+Eval cross: {'epoch': 1, 'p': 0.3815028901723078, 'r': 0.35199999999906134, 'f1': 0.3661581132307225}
+Eval intra cross: {'epoch': 1, 'p': np.float64(0.4394250513347023), 'r': np.float64(0.38979963570127507), 'f1': np.float64(0.41312741312741313)}
+Breakout: 1
+Epoch: 3
+loss=0.1098, acc=0.9510
+loss=0.1305, acc=0.9443
+loss=0.1272, acc=0.9437
+loss=0.1237, acc=0.9490
+loss=0.1158, acc=0.9463
+loss=0.1179, acc=0.9420
+loss=0.1222, acc=0.9467
+loss=0.1207, acc=0.9467
+loss=0.1138, acc=0.9443
+loss=0.1142, acc=0.9477
+loss=0.1238, acc=0.9483
+loss=0.1194, acc=0.9460
+loss=0.1214, acc=0.9447
+====================
+Label-0:
+	INTRA-SENTENCE:
+		TP: 570, TP+FP: 660, TP+FN: 636
+		precision score: 0.8636
+		recall score: 0.8962
+		f1 score: 0.8796
+	CROSS-SENTENCE:
+		TP: 4704, TP+FP: 4937, TP+FN: 4936
+		precision score: 0.9528053473767565
+		recall score: 0.9529983792542639
+		f1 score: 0.9529018530397643
+	INTRA + CROSS:
+		TP: 5274, TP+FP: 5597, TP+FN: 5572
+		precision score: 0.9422905127747008
+		recall score: 0.9465183058147882
+		f1 score: 0.9443996776792909
+Label-1:
+	INTRA-SENTENCE:
+		TP: 84, TP+FP: 150, TP+FN: 174
+		precision score: 0.56
+		recall score: 0.4828
+		f1 score: 0.5185
+	CROSS-SENTENCE:
+		TP: 142, TP+FP: 374, TP+FN: 375
+		precision score: 0.37967914438401157
+		recall score: 0.3786666666656569
+		f1 score: 0.37917222913850784
+	INTRA + CROSS:
+		TP: 226, TP+FP: 524, TP+FN: 549
+		precision score: 0.4312977099236641
+		recall score: 0.4116575591985428
+		f1 score: 0.4212488350419385
+分类报告：
+              precision    recall  f1-score   support
+
+           0       0.94      0.95      0.94      5572
+           1       0.43      0.41      0.42       549
+
+    accuracy                           0.90      6121
+   macro avg       0.69      0.68      0.68      6121
+weighted avg       0.90      0.90      0.90      6121
+
+New best epoch...
+====================
+Label-0:
+	INTRA-SENTENCE:
+		TP: 902, TP+FP: 1002, TP+FN: 1039
+		precision score: 0.9002
+		recall score: 0.8681
+		f1 score: 0.8839
+	CROSS-SENTENCE:
+		TP: 6257, TP+FP: 6560, TP+FN: 6452
+		precision score: 0.9538109756096106
+		recall score: 0.9697768133910462
+		f1 score: 0.9617276355281681
+	INTRA + CROSS:
+		TP: 7159, TP+FP: 7562, TP+FN: 7491
+		precision score: 0.9467072203120868
+		recall score: 0.9556801495127486
+		f1 score: 0.9511725237494187
+Label-1:
+	INTRA-SENTENCE:
+		TP: 208, TP+FP: 345, TP+FN: 308
+		precision score: 0.6029
+		recall score: 0.6753
+		f1 score: 0.6371
+	CROSS-SENTENCE:
+		TP: 314, TP+FP: 509, TP+FN: 617
+		precision score: 0.6168958742620493
+		recall score: 0.5089141004853989
+		f1 score: 0.5577264648677299
+	INTRA + CROSS:
+		TP: 522, TP+FP: 854, TP+FN: 925
+		precision score: 0.6112412177985949
+		recall score: 0.5643243243243243
+		f1 score: 0.5868465430016864
+分类报告：
+              precision    recall  f1-score   support
+
+           0       0.95      0.96      0.95      7491
+           1       0.61      0.56      0.59       925
+
+    accuracy                           0.91      8416
+   macro avg       0.78      0.76      0.77      8416
+weighted avg       0.91      0.91      0.91      8416
+
+====================
+Best result at epoch: 3
+Eval intra: {'epoch': 3, 'p': 0.56, 'r': 0.4828, 'f1': 0.5185}
+Eval cross: {'epoch': 3, 'p': 0.37967914438401157, 'r': 0.3786666666656569, 'f1': 0.37917222913850784}
+Eval intra cross: {'epoch': 3, 'p': np.float64(0.4312977099236641), 'r': np.float64(0.4116575591985428), 'f1': np.float64(0.4212488350419385)}
+Breakout: 0
+Epoch: 4
+loss=0.0973, acc=0.9543
+loss=0.1000, acc=0.9543
+loss=0.1074, acc=0.9490
+loss=0.1161, acc=0.9467
+loss=0.1118, acc=0.9500
+loss=0.1059, acc=0.9523
+loss=0.1026, acc=0.9530
+loss=0.1012, acc=0.9553
+loss=0.1124, acc=0.9500
+loss=0.1173, acc=0.9443
+loss=0.1080, acc=0.9500
+loss=0.1126, acc=0.9470
+loss=0.1223, acc=0.9447
+====================
+Label-0:
+	INTRA-SENTENCE:
+		TP: 564, TP+FP: 660, TP+FN: 636
+		precision score: 0.8545
+		recall score: 0.8868
+		f1 score: 0.8704
+	CROSS-SENTENCE:
+		TP: 4671, TP+FP: 4911, TP+FN: 4936
+		precision score: 0.9511301160657806
+		recall score: 0.9463128038895975
+		f1 score: 0.9487153442748688
+	INTRA + CROSS:
+		TP: 5235, TP+FP: 5571, TP+FN: 5572
+		precision score: 0.9396876682821755
+		recall score: 0.9395190236898779
+		f1 score: 0.9396033384187382
+Label-1:
+	INTRA-SENTENCE:
+		TP: 78, TP+FP: 150, TP+FN: 174
+		precision score: 0.52
+		recall score: 0.4483
+		f1 score: 0.4815
+	CROSS-SENTENCE:
+		TP: 135, TP+FP: 400, TP+FN: 375
+		precision score: 0.33749999999915625
+		recall score: 0.35999999999904003
+		f1 score: 0.34838709627381476
+	INTRA + CROSS:
+		TP: 213, TP+FP: 550, TP+FN: 549
+		precision score: 0.38727272727272727
+		recall score: 0.3879781420765027
+		f1 score: 0.38762511373976344
+分类报告：
+              precision    recall  f1-score   support
+
+           0       0.94      0.94      0.94      5572
+           1       0.39      0.39      0.39       549
+
+    accuracy                           0.89      6121
+   macro avg       0.66      0.66      0.66      6121
+weighted avg       0.89      0.89      0.89      6121
+
+====================
+Best result at epoch: 3
+Eval intra: {'epoch': 3, 'p': 0.56, 'r': 0.4828, 'f1': 0.5185}
+Eval cross: {'epoch': 3, 'p': 0.37967914438401157, 'r': 0.3786666666656569, 'f1': 0.37917222913850784}
+Eval intra cross: {'epoch': 3, 'p': np.float64(0.4312977099236641), 'r': np.float64(0.4116575591985428), 'f1': np.float64(0.4212488350419385)}
+Breakout: 1
+Epoch: 5
+loss=0.0889, acc=0.9620
+loss=0.1039, acc=0.9543
+loss=0.1006, acc=0.9563
+loss=0.0976, acc=0.9570
+loss=0.0992, acc=0.9530
+loss=0.0976, acc=0.9507
+loss=0.1044, acc=0.9540
+loss=0.1010, acc=0.9547
+loss=0.1017, acc=0.9527
+loss=0.1054, acc=0.9510
+loss=0.0884, acc=0.9627
+loss=0.1069, acc=0.9547
+loss=0.1026, acc=0.9563
+====================
+Label-0:
+	INTRA-SENTENCE:
+		TP: 547, TP+FP: 627, TP+FN: 636
+		precision score: 0.8724
+		recall score: 0.8601
+		f1 score: 0.8662
+	CROSS-SENTENCE:
+		TP: 4596, TP+FP: 4818, TP+FN: 4936
+		precision score: 0.9539227895390299
+		recall score: 0.9311183144244466
+		f1 score: 0.9423826117615162
+	INTRA + CROSS:
+		TP: 5143, TP+FP: 5445, TP+FN: 5572
+		precision score: 0.9445362718089991
+		recall score: 0.923007896625987
+		f1 score: 0.933647998547699
+Label-1:
+	INTRA-SENTENCE:
+		TP: 94, TP+FP: 183, TP+FN: 174
+		precision score: 0.5137
+		recall score: 0.5402
+		f1 score: 0.5266
+	CROSS-SENTENCE:
+		TP: 153, TP+FP: 493, TP+FN: 375
+		precision score: 0.3103448275855774
+		recall score: 0.407999999998912
+		f1 score: 0.35253456172040976
+	INTRA + CROSS:
+		TP: 247, TP+FP: 676, TP+FN: 549
+		precision score: 0.36538461538461536
+		recall score: 0.44990892531876137
+		f1 score: 0.403265306122449
+分类报告：
+              precision    recall  f1-score   support
+
+           0       0.94      0.92      0.93      5572
+           1       0.37      0.45      0.40       549
+
+    accuracy                           0.88      6121
+   macro avg       0.65      0.69      0.67      6121
+weighted avg       0.89      0.88      0.89      6121
+
+====================
+Best result at epoch: 3
+Eval intra: {'epoch': 3, 'p': 0.56, 'r': 0.4828, 'f1': 0.5185}
+Eval cross: {'epoch': 3, 'p': 0.37967914438401157, 'r': 0.3786666666656569, 'f1': 0.37917222913850784}
+Eval intra cross: {'epoch': 3, 'p': np.float64(0.4312977099236641), 'r': np.float64(0.4116575591985428), 'f1': np.float64(0.4212488350419385)}
+Breakout: 2
+Epoch: 6
+loss=0.0870, acc=0.9577
+loss=0.0855, acc=0.9600
+loss=0.0923, acc=0.9600
+loss=0.0925, acc=0.9557
+loss=0.0921, acc=0.9553
+loss=0.0956, acc=0.9553
+loss=0.0983, acc=0.9530
+loss=0.0874, acc=0.9600
+loss=0.0960, acc=0.9547
+loss=0.0939, acc=0.9573
+loss=0.1061, acc=0.9513
+loss=0.0976, acc=0.9563
+loss=0.0965, acc=0.9587
+====================
+Label-0:
+	INTRA-SENTENCE:
+		TP: 565, TP+FP: 651, TP+FN: 636
+		precision score: 0.8679
+		recall score: 0.8884
+		f1 score: 0.878
+	CROSS-SENTENCE:
+		TP: 4661, TP+FP: 4881, TP+FN: 4936
+		precision score: 0.9549272690020579
+		recall score: 0.9442868719609108
+		f1 score: 0.9495772634297397
+	INTRA + CROSS:
+		TP: 5226, TP+FP: 5532, TP+FN: 5572
+		precision score: 0.9446854663774403
+		recall score: 0.9379038047379756
+		f1 score: 0.9412824207492796
+Label-1:
+	INTRA-SENTENCE:
+		TP: 88, TP+FP: 159, TP+FN: 174
+		precision score: 0.5535
+		recall score: 0.5057
+		f1 score: 0.5285
+	CROSS-SENTENCE:
+		TP: 155, TP+FP: 430, TP+FN: 375
+		precision score: 0.36046511627823147
+		recall score: 0.4133333333322311
+		f1 score: 0.3850931672032406
+	INTRA + CROSS:
+		TP: 243, TP+FP: 589, TP+FN: 549
+		precision score: 0.41256366723259763
+		recall score: 0.4426229508196721
+		f1 score: 0.4270650263620387
+分类报告：
+              precision    recall  f1-score   support
+
+           0       0.94      0.94      0.94      5572
+           1       0.41      0.44      0.43       549
+
+    accuracy                           0.89      6121
+   macro avg       0.68      0.69      0.68      6121
+weighted avg       0.90      0.89      0.90      6121
+
+New best epoch...
+====================
+Label-0:
+	INTRA-SENTENCE:
+		TP: 915, TP+FP: 1014, TP+FN: 1039
+		precision score: 0.9024
+		recall score: 0.8807
+		f1 score: 0.8914
+	CROSS-SENTENCE:
+		TP: 6281, TP+FP: 6611, TP+FN: 6452
+		precision score: 0.950083194675397
+		recall score: 0.9734965902044368
+		f1 score: 0.9616474005563458
+	INTRA + CROSS:
+		TP: 7196, TP+FP: 7625, TP+FN: 7491
+		precision score: 0.9437377049180328
+		recall score: 0.960619409958617
+		f1 score: 0.9521037311458058
+Label-1:
+	INTRA-SENTENCE:
+		TP: 209, TP+FP: 333, TP+FN: 308
+		precision score: 0.6276
+		recall score: 0.6786
+		f1 score: 0.6521
+	CROSS-SENTENCE:
+		TP: 287, TP+FP: 458, TP+FN: 617
+		precision score: 0.6266375545837847
+		recall score: 0.4651539708258263
+		f1 score: 0.5339534878820378
+	INTRA + CROSS:
+		TP: 496, TP+FP: 791, TP+FN: 925
+		precision score: 0.6270543615676359
+		recall score: 0.5362162162162162
+		f1 score: 0.578088578088578
+分类报告：
+              precision    recall  f1-score   support
+
+           0       0.94      0.96      0.95      7491
+           1       0.63      0.54      0.58       925
+
+    accuracy                           0.91      8416
+   macro avg       0.79      0.75      0.77      8416
+weighted avg       0.91      0.91      0.91      8416
+
+====================
+Best result at epoch: 6
+Eval intra: {'epoch': 6, 'p': 0.5535, 'r': 0.5057, 'f1': 0.5285}
+Eval cross: {'epoch': 6, 'p': 0.36046511627823147, 'r': 0.4133333333322311, 'f1': 0.3850931672032406}
+Eval intra cross: {'epoch': 6, 'p': np.float64(0.41256366723259763), 'r': np.float64(0.4426229508196721), 'f1': np.float64(0.4270650263620387)}
+Breakout: 0
+Epoch: 7
+loss=0.0815, acc=0.9657
+loss=0.0811, acc=0.9630
+loss=0.0903, acc=0.9607
+loss=0.0966, acc=0.9617
+loss=0.0847, acc=0.9607
+loss=0.0885, acc=0.9600
+loss=0.0904, acc=0.9600
+loss=0.0929, acc=0.9583
+loss=0.0893, acc=0.9623
+loss=0.0829, acc=0.9633
+loss=0.0858, acc=0.9613
+loss=0.0812, acc=0.9623
+loss=0.0873, acc=0.9620
+====================
+Label-0:
+	INTRA-SENTENCE:
+		TP: 560, TP+FP: 648, TP+FN: 636
+		precision score: 0.8642
+		recall score: 0.8805
+		f1 score: 0.8723
+	CROSS-SENTENCE:
+		TP: 4588, TP+FP: 4794, TP+FN: 4936
+		precision score: 0.9570296203585821
+		recall score: 0.9294975688814971
+		f1 score: 0.943062692202893
+	INTRA + CROSS:
+		TP: 5148, TP+FP: 5442, TP+FN: 5572
+		precision score: 0.9459757442116868
+		recall score: 0.923905240488155
+		f1 score: 0.9348102415108044
+Label-1:
+	INTRA-SENTENCE:
+		TP: 86, TP+FP: 162, TP+FN: 174
+		precision score: 0.5309
+		recall score: 0.4943
+		f1 score: 0.5119
+	CROSS-SENTENCE:
+		TP: 169, TP+FP: 517, TP+FN: 375
+		precision score: 0.3268858800767372
+		recall score: 0.4506666666654649
+		f1 score: 0.3789237663279651
+	INTRA + CROSS:
+		TP: 255, TP+FP: 679, TP+FN: 549
+		precision score: 0.3755522827687776
+		recall score: 0.4644808743169399
+		f1 score: 0.4153094462540717
+分类报告：
+              precision    recall  f1-score   support
+
+           0       0.95      0.92      0.93      5572
+           1       0.38      0.46      0.42       549
+
+    accuracy                           0.88      6121
+   macro avg       0.66      0.69      0.68      6121
+weighted avg       0.89      0.88      0.89      6121
+
+====================
+Best result at epoch: 6
+Eval intra: {'epoch': 6, 'p': 0.5535, 'r': 0.5057, 'f1': 0.5285}
+Eval cross: {'epoch': 6, 'p': 0.36046511627823147, 'r': 0.4133333333322311, 'f1': 0.3850931672032406}
+Eval intra cross: {'epoch': 6, 'p': np.float64(0.41256366723259763), 'r': np.float64(0.4426229508196721), 'f1': np.float64(0.4270650263620387)}
+Breakout: 1
+Epoch: 8
+loss=0.0699, acc=0.9687
+loss=0.0841, acc=0.9600
+loss=0.0784, acc=0.9640
+loss=0.0694, acc=0.9690
+loss=0.0883, acc=0.9593
+loss=0.0888, acc=0.9587
+loss=0.0934, acc=0.9577
+loss=0.0809, acc=0.9590
+loss=0.0917, acc=0.9573
+loss=0.0856, acc=0.9647
+loss=0.0869, acc=0.9550
+loss=0.0831, acc=0.9627
+loss=0.0861, acc=0.9590
+====================
+Label-0:
+	INTRA-SENTENCE:
+		TP: 590, TP+FP: 686, TP+FN: 636
+		precision score: 0.8601
+		recall score: 0.9277
+		f1 score: 0.8926
+	CROSS-SENTENCE:
+		TP: 4642, TP+FP: 4879, TP+FN: 4936
+		precision score: 0.9514244722277204
+		recall score: 0.9404376012964059
+		f1 score: 0.9458991334784281
+	INTRA + CROSS:
+		TP: 5232, TP+FP: 5565, TP+FN: 5572
+		precision score: 0.9401617250673855
+		recall score: 0.9389806173725772
+		f1 score: 0.9395708000359163
+Label-1:
+	INTRA-SENTENCE:
+		TP: 78, TP+FP: 124, TP+FN: 174
+		precision score: 0.629
+		recall score: 0.4483
+		f1 score: 0.5235
+	CROSS-SENTENCE:
+		TP: 138, TP+FP: 432, TP+FN: 375
+		precision score: 0.319444444443705
+		recall score: 0.36799999999901867
+		f1 score: 0.3420074344458848
+	INTRA + CROSS:
+		TP: 216, TP+FP: 556, TP+FN: 549
+		precision score: 0.38848920863309355
+		recall score: 0.39344262295081966
+		f1 score: 0.3909502262443439
+分类报告：
+              precision    recall  f1-score   support
+
+           0       0.94      0.94      0.94      5572
+           1       0.39      0.39      0.39       549
+
+    accuracy                           0.89      6121
+   macro avg       0.66      0.67      0.67      6121
+weighted avg       0.89      0.89      0.89      6121
+
+====================
+Best result at epoch: 6
+Eval intra: {'epoch': 6, 'p': 0.5535, 'r': 0.5057, 'f1': 0.5285}
+Eval cross: {'epoch': 6, 'p': 0.36046511627823147, 'r': 0.4133333333322311, 'f1': 0.3850931672032406}
+Eval intra cross: {'epoch': 6, 'p': np.float64(0.41256366723259763), 'r': np.float64(0.4426229508196721), 'f1': np.float64(0.4270650263620387)}
+Breakout: 2
+Epoch: 9
+loss=0.0670, acc=0.9677
+loss=0.0776, acc=0.9630
+loss=0.0629, acc=0.9690
+loss=0.0710, acc=0.9650
+loss=0.0765, acc=0.9633
+loss=0.0796, acc=0.9637
+loss=0.0821, acc=0.9607
+loss=0.0806, acc=0.9620
+loss=0.0791, acc=0.9610
+loss=0.0843, acc=0.9597
+loss=0.0876, acc=0.9637
+loss=0.0822, acc=0.9603
+loss=0.0949, acc=0.9600
+====================
+Label-0:
+	INTRA-SENTENCE:
+		TP: 552, TP+FP: 637, TP+FN: 636
+		precision score: 0.8666
+		recall score: 0.8679
+		f1 score: 0.8672
+	CROSS-SENTENCE:
+		TP: 4536, TP+FP: 4739, TP+FN: 4936
+		precision score: 0.9571639586408615
+		recall score: 0.9189627228523259
+		f1 score: 0.9376744181046646
+	INTRA + CROSS:
+		TP: 5088, TP+FP: 5376, TP+FN: 5572
+		precision score: 0.9464285714285714
+		recall score: 0.9131371141421393
+		f1 score: 0.9294848374132262
+Label-1:
+	INTRA-SENTENCE:
+		TP: 89, TP+FP: 173, TP+FN: 174
+		precision score: 0.5145
+		recall score: 0.5115
+		f1 score: 0.513
+	CROSS-SENTENCE:
+		TP: 172, TP+FP: 572, TP+FN: 375
+		precision score: 0.300699300698775
+		recall score: 0.4586666666654436
+		f1 score: 0.3632523754448405
+	INTRA + CROSS:
+		TP: 261, TP+FP: 745, TP+FN: 549
+		precision score: 0.3503355704697987
+		recall score: 0.47540983606557374
+		f1 score: 0.4034003091190108
+分类报告：
+              precision    recall  f1-score   support
+
+           0       0.95      0.91      0.93      5572
+           1       0.35      0.48      0.40       549
+
+    accuracy                           0.87      6121
+   macro avg       0.65      0.69      0.67      6121
+weighted avg       0.89      0.87      0.88      6121
+
+====================
+Best result at epoch: 6
+Eval intra: {'epoch': 6, 'p': 0.5535, 'r': 0.5057, 'f1': 0.5285}
+Eval cross: {'epoch': 6, 'p': 0.36046511627823147, 'r': 0.4133333333322311, 'f1': 0.3850931672032406}
+Eval intra cross: {'epoch': 6, 'p': np.float64(0.41256366723259763), 'r': np.float64(0.4426229508196721), 'f1': np.float64(0.4270650263620387)}
+Breakout: 3
